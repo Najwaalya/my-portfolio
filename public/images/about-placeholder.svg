@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460" fill="none">
+  <rect width="420" height="460" fill="#B6CFE2"/>
+  <rect x="20" y="20" width="380" height="420" rx="10" fill="#F8F5F0" stroke="#432f2e" stroke-width="2"/>
+  <rect x="44" y="48" width="332" height="240" rx="8" fill="#6C8EA4" stroke="#432f2e" stroke-width="2"/>
+  <circle cx="210" cy="142" r="52" fill="#F8F5F0" stroke="#432f2e" stroke-width="2.2"/>
+  <path d="M158 140C158 106 181 84 210 84C239 84 262 106 262 140C254 119 235 108 210 108C185 108 166 119 158 140Z" fill="#432f2e"/>
+  <circle cx="194" cy="144" r="4.5" fill="#432f2e"/>
+  <circle cx="226" cy="144" r="4.5" fill="#432f2e"/>
+  <path d="M198 162C205 168 215 168 222 162" stroke="#432f2e" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M138 288C138 238 169 208 210 208C251 208 282 238 282 288H138Z" fill="#432f2e"/>
+  <rect x="52" y="314" width="316" height="20" rx="4" fill="#E3EEF6" stroke="#6C8EA4" stroke-width="1.5"/>
+  <rect x="52" y="348" width="230" height="14" rx="4" fill="#6C8EA4" fill-opacity="0.18"/>
+  <rect x="52" y="372" width="270" height="14" rx="4" fill="#E5DDD3"/>
+  <text x="210" y="418" text-anchor="middle" fill="#432f2e" font-family="Georgia, serif" font-style="italic" font-size="16">Workspace &amp; Coding Notes</text>
+</svg>

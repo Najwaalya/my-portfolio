@@ -1,26 +1,226 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-canvas: #EFE7DC;
+  --bg-surface: #FAF6F0;
+  --bg-surface-soft: #FAF6F0;
+  --text-primary: #432f2e;
+  --text-secondary: rgba(67, 47, 46, 0.8);
+  --border-subtle: rgba(67, 47, 46, 0.2);
+  --accent-blue: #6C8EA4;
+  --stamp-bg: #FAF6F0;
+  --stamp-border: rgba(67, 47, 46, 0.22);
+  --envelope-bg: #FAF6F0;
+  --envelope-flap: #DFD3C3;
+  --envelope-stroke: #432f2e;
+  --monogram-bg: #FAF6F0;
+  --monogram-ring: #DFD3C3;
+}
+
+.dark {
+  --bg-canvas: #211716;
+  --bg-surface: #2E201F;
+  --bg-surface-soft: #2E201F;
+  --text-primary: #F5EFE6;
+  --text-secondary: #C9BEB2;
+  --border-subtle: #4A3634;
+  --accent-blue: #6C8EA4;
+  --stamp-bg: #2E201F;
+  --stamp-border: rgba(155, 186, 209, 0.32);
+  --envelope-bg: #2E201F;
+  --envelope-flap: #3F2D2B;
+  --envelope-stroke: #C9BEB2;
+  --monogram-bg: #2E201F;
+  --monogram-ring: #4A3634;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-blue-scrap: #6C8EA4;
+  --color-blue-pastel: #B6CFE2;
+  --color-blue-tint: #E3EEF6;
+  --color-blue-stripe: #6C8EA4;
+  --color-oat: #EFE7DC;
+  --color-ivory: #FAF6F0;
+  --color-tan: #DFD3C3;
+  --color-chocopie: #432f2e;
+  --color-taupe: #D5C6B5;
+  --color-espresso: #211716;
+  --color-mocha: #2E201F;
+  --color-warm-cream: #F5EFE6;
+  --color-muted-sand: #C9BEB2;
+  --color-slate-night: #1A2633;
+  --color-deep-cocoa: #18100F;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-hand: var(--font-caveat), cursive;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Soft blue vertical stripes over Warm Oat (About Me band) */
+.bg-butter-stripes {
+  background-color: #EFE7DC;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(108,142,164,0.18) 0px,
+    rgba(108,142,164,0.18) 14px,
+    #EFE7DC 14px,
+    #EFE7DC 28px
+  );
+}
+
+.dark .bg-butter-stripes {
+  background-color: #211716;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(108,142,164,0.15) 0px,
+    rgba(108,142,164,0.15) 14px,
+    #211716 14px,
+    #211716 28px
+  );
+}
+
+/* Dusty blue vertical stripes over Warm Oat (Experience & Achievements band) */
+.bg-blue-stripes {
+  background-color: #EFE7DC;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(108,142,164,0.18) 0px,
+    rgba(108,142,164,0.18) 12px,
+    #EFE7DC 12px,
+    #EFE7DC 24px
+  );
+}
+
+.dark .bg-blue-stripes {
+  background-color: #211716;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(108,142,164,0.22) 0px,
+    rgba(108,142,164,0.22) 12px,
+    #211716 12px,
+    #211716 24px
+  );
+}
+
+/* Steel Blue background with staggered 5-point star polkadot pattern */
+.bg-blue-pattern {
+  background-color: #6C8EA4;
+  background-image: url("data:image/svg+xml,%3Csvg width='140' height='140' viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23FAF6F0' fill-opacity='0.14'%3E%3Cpath d='M35.0 23.0L38.2 30.6L46.4 31.3L40.1 36.7L42.1 44.7L35.0 40.4L27.9 44.7L29.9 36.7L23.6 31.3L31.8 30.6Z'/%3E%3Cpath d='M105.0 93.0L108.2 100.6L116.4 101.3L110.1 106.7L112.1 114.7L105.0 110.4L97.9 114.7L99.9 106.7L93.6 101.3L101.8 100.6Z'/%3E%3Cpath d='M105.0 27.5L107.0 32.3L112.1 32.7L108.2 36.0L109.4 41.1L105.0 38.4L100.6 41.1L101.8 36.0L97.9 32.7L103.0 32.3Z'/%3E%3Cpath d='M35.0 97.5L37.0 102.3L42.1 102.7L38.2 106.0L39.4 111.1L35.0 108.4L30.6 111.1L31.8 106.0L27.9 102.7L33.0 102.3Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.dark .bg-blue-pattern {
+  background-color: #1A2633;
+  background-image: url("data:image/svg+xml,%3Csvg width='140' height='140' viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23FAF6F0' fill-opacity='0.10'%3E%3Cpath d='M35.0 23.0L38.2 30.6L46.4 31.3L40.1 36.7L42.1 44.7L35.0 40.4L27.9 44.7L29.9 36.7L23.6 31.3L31.8 30.6Z'/%3E%3Cpath d='M105.0 93.0L108.2 100.6L116.4 101.3L110.1 106.7L112.1 114.7L105.0 110.4L97.9 114.7L99.9 106.7L93.6 101.3L101.8 100.6Z'/%3E%3Cpath d='M105.0 27.5L107.0 32.3L112.1 32.7L108.2 36.0L109.4 41.1L105.0 38.4L100.6 41.1L101.8 36.0L97.9 32.7L103.0 32.3Z'/%3E%3Cpath d='M35.0 97.5L37.0 102.3L42.1 102.7L38.2 106.0L39.4 111.1L35.0 108.4L30.6 111.1L31.8 106.0L27.9 102.7L33.0 102.3Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Subtle architectural dot grid over Steel Blue (Personal Skills band) */
+.bg-steel-dotgrid {
+  background-image: radial-gradient(
+    rgba(250, 246, 240, 0.14) 1px,
+    transparent 1.4px
+  );
+  background-size: 22px 22px;
+}
+
+.dark .bg-steel-dotgrid {
+  background-image: radial-gradient(
+    rgba(250, 246, 240, 0.1) 1px,
+    transparent 1.4px
+  );
+}
+
+/* Crisp Ivory Index Card ruled lines */
+.bg-index-card-lines {
+  background-color: #FAF6F0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    rgba(67, 47, 46, 0.14) 35px,
+    rgba(67, 47, 46, 0.14) 36px
+  );
+}
+
+.dark .bg-index-card-lines {
+  background-color: #2E201F;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 35px,
+    rgba(155, 186, 209, 0.14) 35px,
+    rgba(155, 186, 209, 0.14) 36px
+  );
+}
+
+/* Perforated Postage Stamp Card with perfectly circular teeth at any height */
+.postage-stamp-surface {
+  background-color: var(--stamp-bg);
+  -webkit-mask-image:
+    radial-gradient(6px at 50% 0, transparent 96%, #000 100%),
+    radial-gradient(6px at 50% 100%, transparent 96%, #000 100%),
+    radial-gradient(6px at 0 50%, transparent 96%, #000 100%),
+    radial-gradient(6px at 100% 50%, transparent 96%, #000 100%);
+  -webkit-mask-position: 50% 0, 50% 100%, 0 50%, 100% 50%;
+  -webkit-mask-size: 20px 100%, 20px 100%, 100% 20px, 100% 20px;
+  -webkit-mask-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  -webkit-mask-composite: destination-in;
+  mask-image:
+    radial-gradient(6px at 50% 0, transparent 96%, #000 100%),
+    radial-gradient(6px at 50% 100%, transparent 96%, #000 100%),
+    radial-gradient(6px at 0 50%, transparent 96%, #000 100%),
+    radial-gradient(6px at 100% 50%, transparent 96%, #000 100%);
+  mask-position: 50% 0, 50% 100%, 0 50%, 100% 50%;
+  mask-size: 20px 100%, 20px 100%, 100% 20px, 100% 20px;
+  mask-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+  mask-composite: intersect;
+}
+
+/* Horizontal marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle paper shadow */
+.scrapbook-shadow {
+  box-shadow: 0 10px 28px -8px rgba(67, 47, 46, 0.16),
+    0 2px 6px rgba(67, 47, 46, 0.08);
+}
+
+.dark .scrapbook-shadow {
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.45),
+    0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.folder-shadow {
+  box-shadow: 0 12px 26px -10px rgba(67, 47, 46, 0.18);
+}
+
+.dark .folder-shadow {
+  box-shadow: 0 14px 30px -10px rgba(0, 0, 0, 0.5);
 }

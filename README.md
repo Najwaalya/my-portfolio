@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portofolio Personal Full-Stack — Teknik Informatika
 
-## Getting Started
+Aplikasi web portofolio personal bergaya *editorial scrapbook* untuk mahasiswi/developer Teknik Informatika, dibangun menggunakan **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Lucide React**, dan **Supabase** (PostgreSQL, Auth, & Storage) lengkap dengan **Admin CMS Dashboard** (`/admin`).
 
-First, run the development server:
+## Fitur Utama
 
+- **Halaman Publik (`/`)**:
+  - **Top Bar & Hero Section** (`#9BBAD1` & `#F8F5F0`) dengan foto beraksen amplop segel lilin biru & monogram stempel SVG.
+  - **Marquee Divider** horizontal dengan ikon bintang SVG.
+  - **Quick Student ID & About Me** (*index card* berklip kertas SVG di atas pola Dusty Sky Blue `#9BBAD1` + cerita latar belakang IT di atas garis vertikal biru lembut `#DCE8F2` & `#F8F5F0`).
+  - **Tech Stack & Core Skills** di atas latar gelap Chocopie (`#432f2e`) dengan 4 kartu *sticky notes* (*Frontend & Mobile*, *Backend & API*, *Data & AI*, *DevOps & Tools*).
+  - **Projects Showcase** bergaya *File Folder Tabs* 2x2 dengan preview screenshot menyembul dan **Modal Studi Kasus** interaktif.
+  - **Experience & Achievements** dalam bingkai prangko (*Postage Stamp SVG*) di atas garis vertikal Blue.
+  - **Contact Form & Footer** terhubung langsung ke tabel `messages` di Supabase.
+  - Dilengkapi **fallback data seed awal** sehingga halaman langsung tampil penuh bahkan sebelum database diisi.
+- **Admin CMS (`/login` & `/admin`)**:
+  - Autentikasi aman menggunakan Supabase Auth (Email & Password) dengan proteksi rute di `proxy.ts` dan verifikasi server-side.
+  - Edit **Profile & Hero** (termasuk upload foto profil & file CV ke Supabase Storage `portfolio-assets`).
+  - Edit **About & Student ID**.
+  - **Tech Stack Manager** (CRUD skill & kategori).
+  - **Projects Manager** (CRUD, atur urutan tampil, upload thumbnail, tags, GitHub/Live Demo, & studi kasus).
+  - **Experience Manager** (CRUD magang, asisten praktikum, organisasi, lomba, sertifikasi).
+  - **Inbox Pesan** untuk membaca, menandai sudah dibaca, dan menghapus pesan dari pengunjung.
+
+---
+
+## Cara Setup & Menjalankan SQL Schema di Supabase
+
+### 1. Buat Project Supabase & Salin Environment Variables
+1. Masuk ke [Supabase Dashboard](https://supabase.com/dashboard) dan buat project baru.
+2. Buka **Project Settings → API** (atau **Connect**), lalu salin **Project URL** dan **anon / publishable key**.
+3. Duplikat file `.env.example` menjadi `.env.local` di root project:
+   ```bash
+   cp .env.example .env.local
+   ```
+4. Isi `.env.local`:
+   ```env
+   NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
+   ```
+
+### 2. Jalankan SQL Schema di Supabase Dashboard
+1. Di Supabase Dashboard project Anda, buka menu **SQL Editor** di sidebar kiri.
+2. Klik **New Query**.
+3. Salin seluruh isi file `supabase/schema.sql` ke dalam editor tersebut.
+4. Klik **Run** (atau `Ctrl+Enter`).
+   Script ini otomatis membuat:
+   - Tabel `profile`, `skills`, `projects`, `experiences`, dan `messages`.
+   - Aturan **Row Level Security (RLS)** (publik hanya bisa `SELECT` konten & `INSERT` pesan contact; hanya user terautentikasi yang bisa mengubah konten atau membaca inbox).
+   - Bucket Storage publik bernama `portfolio-assets` beserta policy upload untuk admin.
+   - Data seed awal untuk portofolio mahasiswi Teknik Informatika.
+
+### 3. Buat Akun Admin di Supabase Auth
+1. Di Supabase Dashboard, buka **Authentication → Users**.
+2. Klik **Add user → Create new user**.
+3. Masukkan email & password admin yang ingin digunakan untuk login di `/login`.
+
+### 4. Jalankan Aplikasi Secara Lokal
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Buka `http://localhost:3000` untuk melihat halaman publik dan `http://localhost:3000/login` untuk masuk ke Admin CMS.

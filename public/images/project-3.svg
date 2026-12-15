@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#9BBAD1"/>
+  <rect x="28" y="28" width="584" height="344" rx="12" fill="#432f2e"/>
+  <circle cx="58" cy="56" r="6" fill="#B6CFE2"/>
+  <circle cx="78" cy="56" r="6" fill="#9BBAD1"/>
+  <circle cx="98" cy="56" r="6" fill="#F8F5F0"/>
+  <text x="58" y="112" fill="#B6CFE2" font-family="monospace" font-size="16">$ docker run --memory=128m judge-worker</text>
+  <text x="58" y="148" fill="#F8F5F0" font-family="monospace" font-size="15">[PASS] Test Case #1 — 12ms / 18.4MB</text>
+  <text x="58" y="180" fill="#F8F5F0" font-family="monospace" font-size="15">[PASS] Test Case #2 — 15ms / 19.1MB</text>
+  <text x="58" y="212" fill="#9BBAD1" font-family="monospace" font-size="15">[PASS] Complexity Check: O(N log N)</text>
+  <rect x="58" y="246" width="524" height="92" rx="10" fill="#F8F5F0"/>
+  <text x="82" y="288" fill="#432f2e" font-family="Georgia, serif" font-weight="700" font-size="22">CodeLab Auto-Judge Engine</text>
+  <text x="82" y="316" fill="#432f2e" font-family="sans-serif" font-size="14" opacity="0.8">Sandboxed Grading &bull; 1.400+ Submissions / Bulan</text>
+</svg>

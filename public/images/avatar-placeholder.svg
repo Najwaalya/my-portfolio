@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" fill="none">
+  <rect width="420" height="500" fill="#E3EEF6"/>
+  <rect x="24" y="24" width="372" height="452" rx="12" fill="#F8F5F0" stroke="#432f2e" stroke-width="2" stroke-opacity="0.18"/>
+  <circle cx="210" cy="185" r="78" fill="#6C8EA4" stroke="#432f2e" stroke-width="2.5"/>
+  <path d="M132 182C132 132 167 98 210 98C253 98 288 132 288 182C282 152 252 135 210 135C168 135 138 152 132 182Z" fill="#432f2e"/>
+  <circle cx="186" cy="186" r="6" fill="#432f2e"/>
+  <circle cx="234" cy="186" r="6" fill="#432f2e"/>
+  <rect x="167" y="171" width="36" height="28" rx="8" stroke="#432f2e" stroke-width="2.5" fill="none"/>
+  <rect x="217" y="171" width="36" height="28" rx="8" stroke="#432f2e" stroke-width="2.5" fill="none"/>
+  <path d="M203 184H217" stroke="#432f2e" stroke-width="2.5"/>
+  <path d="M196 212C204 220 216 220 224 212" stroke="#432f2e" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M116 390C116 318 158 276 210 276C262 276 304 318 304 390V430H116V390Z" fill="#6C8EA4" stroke="#432f2e" stroke-width="2.5"/>
+  <path d="M180 278L210 318L240 278" fill="#F8F5F0" stroke="#432f2e" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="140" y="346" width="140" height="84" rx="8" fill="#B6CFE2" stroke="#432f2e" stroke-width="2.2"/>
+  <path d="M174 388L164 380L174 372M246 388L256 380L246 372M216 368L204 392" stroke="#432f2e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F8F5F0"/>
+  <rect x="24" y="24" width="592" height="352" rx="14" fill="#432f2e"/>
+  <rect x="48" y="52" width="256" height="296" rx="10" fill="#F8F5F0"/>
+  <rect x="70" y="80" width="160" height="16" rx="4" fill="#432f2e"/>
+  <rect x="70" y="114" width="212" height="12" rx="4" fill="#9BBAD1"/>
+  <rect x="70" y="138" width="194" height="12" rx="4" fill="#E6DDD3"/>
+  <rect x="70" y="162" width="204" height="12" rx="4" fill="#B6CFE2"/>
+  <rect x="70" y="198" width="212" height="114" rx="8" fill="#E3EEF6" stroke="#432f2e" stroke-width="1.5"/>
+  <rect x="328" y="52" width="264" height="296" rx="10" fill="#B6CFE2"/>
+  <text x="352" y="102" fill="#432f2e" font-family="Georgia, serif" font-weight="700" font-size="22">AksaraAI RAG</text>
+  <rect x="352" y="128" width="216" height="62" rx="8" fill="#F8F5F0" stroke="#432f2e" stroke-width="1.5"/>
+  <text x="368" y="164" fill="#432f2e" font-family="sans-serif" font-size="13">Citation [p.4] &bull; Semantic Match 96%</text>
+  <rect x="352" y="210" width="216" height="108" rx="8" fill="#9BBAD1" stroke="#432f2e" stroke-width="1.5"/>
+  <text x="368" y="256" fill="#432f2e" font-family="sans-serif" font-weight="600" font-size="14">FastAPI + pgvector Pipeline</text>
+</svg>

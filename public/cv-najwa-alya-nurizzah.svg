@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 1123" fill="none">
+  <rect width="794" height="1123" fill="#F8F5F0"/>
+  <rect x="0" y="0" width="794" height="16" fill="#6C8EA4"/>
+  <rect x="56" y="56" width="682" height="1011" fill="#FFFFFF" stroke="#432f2e" stroke-width="1.5"/>
+  <text x="96" y="130" fill="#432f2e" font-family="Georgia, serif" font-weight="700" font-size="38">Najwa Alya Nurizzah</text>
+  <text x="96" y="164" fill="#432f2e" font-family="sans-serif" font-size="16" opacity="0.8">D4 Teknik Informatika &bull; Politeknik Negeri Malang &bull; Full-Stack Web &amp; Applied AI Engineer</text>
+  <line x1="96" y1="190" x2="698" y2="190" stroke="#432f2e" stroke-width="1.5"/>
+  <text x="96" y="236" fill="#432f2e" font-family="Georgia, serif" font-weight="700" font-size="20">Ringkasan Profil</text>
+  <text x="96" y="268" fill="#432f2e" font-family="sans-serif" font-size="14">Mahasiswi Teknik Informatika yang fokus pada Next.js, TypeScript, PostgreSQL/Supabase, dan AI terapan.</text>
+  <text x="96" y="330" fill="#432f2e" font-family="Georgia, serif" font-weight="700" font-size="20">Pengalaman Utama</text>
+  <text x="96" y="364" fill="#432f2e" font-family="sans-serif" font-weight="700" font-size="15">Software Engineer Intern — PT Kreasi Digital Nusantara (2025)</text>
+  <text x="96" y="390" fill="#432f2e" font-family="sans-serif" font-size="14">Optimasi query API &amp; dashboard analitik pelanggan berbasis Next.js dan PostgreSQL.</text>
+  <text x="96" y="434" fill="#432f2e" font-family="sans-serif" font-weight="700" font-size="15">Koordinator Asisten Praktikum Basis Data — Lab RPL (2025)</text>
+  <text x="96" y="460" fill="#432f2e" font-family="sans-serif" font-size="14">Membimbing 90+ mahasiswa dalam normalisasi skema relasional dan API backend.</text>
+  <text x="96" y="520" fill="#432f2e" font-family="Georgia, serif" font-weight="700" font-size="20">Keahlian Teknis</text>
+  <text x="96" y="552" fill="#432f2e" font-family="sans-serif" font-size="14">TypeScript, Next.js, React, Tailwind CSS, Node.js, PostgreSQL, Supabase, Python, FastAPI, Docker.</text>
+  <text x="96" y="1020" fill="#432f2e" font-family="sans-serif" font-size="12" opacity="0.6">Placeholder CV — Unggah CV PDF asli Anda melalui Admin Dashboard (/admin).</text>
+</svg>
